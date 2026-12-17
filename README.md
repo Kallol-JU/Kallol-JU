@@ -9,4 +9,4 @@ my website - [click here](https://kall0l.me)
 
 ### Support my work
 
-If you'd like to support my work, you can [pay via UPI](upi://pay?pa=mukherjeekallol42%40okhdfcbank&pn=Kallol%20Mukherjee&cu=INR) or use this UPI ID: `mukherjeekallol42@okhdfcbank`.
+To support my work via any UPI app, use this UPI ID: `mukherjeekallol42@okhdfcbank`.
