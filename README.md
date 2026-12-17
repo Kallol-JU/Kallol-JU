@@ -7,6 +7,4 @@ i am currently working on ~
 
 my website - [click here](https://kall0l.me)
 
-### Support my work
 
-To support my work via any UPI app, use this UPI ID: `mukherjeekallol42@okhdfcbank`.
